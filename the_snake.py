@@ -129,7 +129,7 @@ class Apple(GameObject):
     """Яблоко: хранит свою позицию на игровом поле."""
 
     def __init__(self, snake_positions=None):
-        '''Создаёт яблоко в случайной клетке поля.'''
+        """Создаёт яблоко в случайной клетке поля."""
         super().__init__()
         self.body_color = APPLE_COLOR
         self.randomize_position(snake_positions)
@@ -146,7 +146,7 @@ class Apple(GameObject):
         self.position = (0, 0)
 
     def draw(self, surface):
-        '''Рисует яблоко как квадрат размером в одну клетку.'''
+        """Рисует яблоко как квадрат размером в одну клетку."""
         pygame.draw.rect(surface, self.body_color, self.rect)
 
 
